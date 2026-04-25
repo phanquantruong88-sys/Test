@@ -65,7 +65,7 @@
 <hr />
 
 <h2>🛠 Hướng dẫn chi tiết các chức năng</h2>
-
+<li><b>Lệnh Python:</b></b> Python main.py <b></li>
 <details open>
   <summary><b style="font-size: 1.2em;">1. Changer Info (Thay đổi danh tính)</b></summary>
   <p>Biến giả lập thành một thiết bị di động thật để vượt qua các lớp kiểm tra phần cứng của Game.</p>
