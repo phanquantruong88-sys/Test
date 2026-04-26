@@ -108,6 +108,6 @@
 <hr />
 
 <div align="center">
-  <p><i>Phát triển bởi <b>THSOFT</b> - Giải pháp MMO & Automation hàng đầu 2026</i></p>
-  <p>© 2026 THSOFT Team. All Rights Reserved.</p>
+  <p><i>Phát triển bởi <b>Phan Quan Trường</b>2026</i></p>
+  <p>Donate KienLongBank 24243939 </p>
 </div>
