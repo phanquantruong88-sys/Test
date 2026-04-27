@@ -40,6 +40,7 @@
 | Thuộc tính | Giá trị thiết lập | Trạng thái |
 | :--- | :--- | :---: |
 | **LDPlayer** | Fb tìm cuumaypage | ✅ |
+| **Python version** | 3.14.4 | ✅ |
 | **Chế độ màn hình** | Di động (Mobile) | ✅ |
 | **Độ phân giải** | **540 x 960** | ❗ |
 | **DPI** | **240** | ❗ |
