@@ -89,5 +89,9 @@
     💳 Số tài khoản: <code style="color: #2ecc71; font-size: 1.2em;">24243939</code>
   </div>
   <br><br>
-  <img src="https://capsule-render.vercel.app/render?type=rect&color=auto&height=30&section=footer" width="100%" />
+  <p align="center">
+  <a href="https://www.facebook.com/pqtruong0401/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-Phan%20Quan%20Trường-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Profile" />
+  </a>
+</p>
 </div>
