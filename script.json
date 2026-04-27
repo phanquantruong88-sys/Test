@@ -1,0 +1,93 @@
+[
+    {
+        "action": "Xóa Data App",
+        "value": "com.garena.gaslite",
+        "timeout": 1.0,
+        "delay": 1.0,
+        "retries": 1
+    },
+    {
+        "action": "Mở App",
+        "value": "com.garena.gaslite",
+        "timeout": 0.0,
+        "delay": 0.0,
+        "retries": 1
+    },
+    {
+        "action": "Check Ảnh",
+        "value": "1.png",
+        "timeout": 3.0,
+        "delay": 3.0,
+        "retries": 2
+    },
+    {
+        "action": "Click Ảnh",
+        "value": "2.png",
+        "timeout": 2.0,
+        "delay": 1.0,
+        "retries": 1
+    },
+    {
+        "action": "Nhập Tài Khoản",
+        "value": "2.png",
+        "timeout": 2.0,
+        "delay": 1.0,
+        "retries": 1
+    },
+    {
+        "action": "Click Ảnh",
+        "value": "matkhau.png",
+        "timeout": 2.0,
+        "delay": 1.0,
+        "retries": 1
+    },
+    {
+        "action": "Nhập Mật Khẩu",
+        "value": "matkhau.png",
+        "timeout": 2.0,
+        "delay": 1.0,
+        "retries": 1
+    },
+    {
+        "action": "Click Ảnh",
+        "value": "4.png",
+        "timeout": 2.0,
+        "delay": 3.0,
+        "retries": 1
+    },
+    {
+        "action": "Mở App",
+        "value": "com.garena.game.kgvn",
+        "timeout": 2.0,
+        "delay": 10.0,
+        "retries": 1
+    },
+    {
+        "action": "Check Ảnh",
+        "value": "5.png",
+        "timeout": 2.0,
+        "delay": 2.0,
+        "retries": 5
+    },
+    {
+        "action": "Click Ảnh",
+        "value": "5.png",
+        "timeout": 2.0,
+        "delay": 2.0,
+        "retries": 2
+    },
+    {
+        "action": "Click Ảnh",
+        "value": "ok.png",
+        "timeout": 5.0,
+        "delay": 2.0,
+        "retries": 2
+    },
+    {
+        "action": "Kết thúc Kịch Bản",
+        "value": "",
+        "timeout": 1.0,
+        "delay": 1.0,
+        "retries": 1
+    }
+]
